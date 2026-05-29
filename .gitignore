@@ -1,0 +1,38 @@
+# Data files — never push to GitHub
+data/raw/*.csv
+data/raw/*.xlsx
+data/processed/*.csv
+data/processed/*.pkl
+data/processed/*.npy
+data/processed/*.parquet
+
+# Keep folder structure visible on GitHub
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Models and submissions
+models/*.joblib
+models/*.pkl
+!models/.gitkeep
+
+submissions/*.csv
+!submissions/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
